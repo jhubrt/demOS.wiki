@@ -1,4 +1,6 @@
-Welcome to the demOS wiki!
+# Welcome to the demOS wiki
 
-[![REBiRTH](doxygen)](http://cyber.savina.net/rebirth/doxygen/rebirth/html/index.html)
-[![demOS](doxygen)](http://cyber.savina.net/rebirth/doxygen/demosdk/html/index.html)
+Here are links on Doxygen generated documentations...
+
+* [![REBiRTH](doxygen)](http://cyber.savina.net/rebirth/doxygen/rebirth/html/index.html) <BR>
+* [![demOS](doxygen)](http://cyber.savina.net/rebirth/doxygen/demosdk/html/index.html) <BR>
